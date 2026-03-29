@@ -1,0 +1,1 @@
+# Push to GitHub\n\nStatus: Committed changes to main (7626f13).\n\nNext:\n1. Restart VSCode or new terminal for gh CLI PATH.\n2. gh auth login\n3. git checkout -b blackboxai/fixes\n4. git push -u origin blackboxai/fixes\n5. gh pr create --fill\n\nRepo: https://github.com/tehkotak231/wedding-invitation
