@@ -1,0 +1,1 @@
+# Remove Wishes Section\n\n## Steps:\n1. [x] Remove import and <Wishes /> JSX from app/page.tsx.\n2. [x] Delete components/sections/Wishes.tsx.\n3. [x] Update TODO progress.\n4. [x] Restart dev server and verify no errors (compiles successfully).\n5. [x] Complete task.\n\nProgress: Complete. Wishes section removed, site runs fine.

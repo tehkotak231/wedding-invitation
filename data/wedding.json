@@ -1,0 +1,108 @@
+{
+  "groom": {
+    "name": "Raka Satria Wijaya",
+    "nickname": "Raka",
+    "fullName": "Raka Satria Wijaya, S.T.",
+    "father": "Bpk. Hendra Wijaya",
+    "mother": "Ibu Sri Mulyani",
+    "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=400&h=400&fit=crop&crop=face",
+    "instagram": "@rakasatria"
+  },
+  "bride": {
+    "name": "Anastasia Putri Dewi",
+    "nickname": "Tasya",
+    "fullName": "Anastasia Putri Dewi, S.Pd.",
+    "father": "Bpk. Bambang Dewi",
+    "mother": "Ibu Retno Wulandari",
+    "photo": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+    "instagram": "@tasyaputri"
+  },
+  "akad": {
+    "date": "2025-09-20",
+    "day": "Sabtu",
+    "time": "08:00 WIB",
+    "venue": "Masjid Al-Ikhlas",
+    "address": "Jl. Sudirman No. 45, Jakarta Selatan",
+    "mapsUrl": "https://maps.google.com/maps?q=-6.2088,106.8456&z=15&output=embed",
+    "mapsLink": "https://maps.google.com/?q=-6.2088,106.8456"
+  },
+  "resepsi": {
+    "date": "2025-09-20",
+    "day": "Sabtu",
+    "time": "11:00 – 14:00 WIB",
+    "venue": "Ballroom The Ritz Jakarta",
+    "address": "Jl. Thamrin No. 10, Jakarta Pusat",
+    "mapsUrl": "https://maps.google.com/maps?q=-6.1944,106.8229&z=15&output=embed",
+    "mapsLink": "https://maps.google.com/?q=-6.1944,106.8229"
+  },
+  "gallery": [
+    {
+      "id": 1,
+      "src": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1519741497674-611481863552?w=400&h=300&fit=crop",
+      "caption": "Momen indah bersama"
+    },
+    {
+      "id": 2,
+      "src": "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=400&h=300&fit=crop",
+      "caption": "Senyum kebahagiaan"
+    },
+    {
+      "id": 3,
+      "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=400&h=300&fit=crop",
+      "caption": "Berdua selamanya"
+    },
+    {
+      "id": 4,
+      "src": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=400&h=300&fit=crop",
+      "caption": "Cinta tanpa batas"
+    },
+    {
+      "id": 5,
+      "src": "https://images.unsplash.com/photo-1591604021695-0c69b7c05981?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1591604021695-0c69b7c05981?w=400&h=300&fit=crop",
+      "caption": "Langkah menuju bahagia"
+    },
+    {
+      "id": 6,
+      "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&h=600&fit=crop",
+      "thumb": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&h=300&fit=crop",
+      "caption": "Kenangan terindah"
+    }
+  ],
+  "loveStory": [
+    {
+      "year": "2018",
+      "title": "Pertama Bertemu",
+      "description": "Takdir mempertemukan kami di sebuah seminar di kampus. Pandangan pertama yang tak terlupakan.",
+      "icon": "✨"
+    },
+    {
+      "year": "2019",
+      "title": "Mulai Dekat",
+      "description": "Dari teman menjadi sahabat. Setiap hari terasa lebih berwarna saat bersamamu.",
+      "icon": "🌱"
+    },
+    {
+      "year": "2020",
+      "title": "Resmi Berpacaran",
+      "description": "Pada 14 Februari 2020, Raka memberanikan diri mengungkapkan perasaannya. Tasya menerimanya dengan senyum.",
+      "icon": "💑"
+    },
+    {
+      "year": "2022",
+      "title": "Bertemu Keluarga",
+      "description": "Pertama kali bertemu keluarga masing-masing, mendapat restu penuh untuk melanjutkan ke jenjang pernikahan.",
+      "icon": "👨‍👩‍👧‍👦"
+    }
+  ],
+  "music": {
+    "title": "Perfect - Ed Sheeran",
+    "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+  },
+  "hashtag": "#RakaTasyaForever",
+  "whatsappNumber": "6281234567890"
+}
